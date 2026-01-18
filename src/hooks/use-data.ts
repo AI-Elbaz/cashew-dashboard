@@ -22,7 +22,7 @@ const rawTransactionSchema = z.object({
   currency: z.string().optional().nullable(),
   title: z.string().optional().nullable(),
   note: z.string().optional().nullable(),
-  income: z.union([z.boolean(), z.string(), z.number()]).optional().nullable(),
+  income: z.boolean().optional().nullable(),
   type: z.string().optional().nullable(),
   "category name": z.string().optional().nullable(),
   "subcategory name": z.string().optional().nullable(),
@@ -42,9 +42,7 @@ interface MonthlyData {
   categories: Record<string, number>;
 }
 
-const parseIncome = (
-  value: boolean | string | number | undefined | null,
-): boolean => {
+const parseIncome = (value: boolean | undefined | null): boolean => {
   if (value === undefined) return false;
   if (typeof value === "boolean") return value;
   if (typeof value === "string") return value === "true";
