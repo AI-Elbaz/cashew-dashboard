@@ -1,13 +1,19 @@
 # Financial Dashboard
 
-A client-side dashboard for visualizing personal financial data. This application parses CSV exports (specifically optimized for Cashew) to generate interactive charts, trends, and actionable insights.
+A single-file, client-side dashboard for visualizing personal financial data. This application parses CSV exports (specifically optimized for Cashew) to generate interactive charts, trends, and actionable insights.
+
+## About This Project
+
+This is a **personal utility tool** designed for individual use. The entire application is intentionally built as a single file to make it easy to update and iterate using AI assistants like Claude. 
+
+**Note:** This project was primarily generated and refined through AI assistance. It's optimized for personal convenience rather than production standards, so please don't judge my coding skills based on this.
 
 ## Features
 
 *   **Interactive Visualization:** View income, expense, and savings trends over time using Recharts.
 *   **Deep Analysis:** Calculate savings rates, financial runway, and expense volatility.
 *   **Smart Filtering:** Filter by custom timeframes (Month, Quarter, Year, YTD) and toggle "Big Expenses" to normalize data.
-*   **Category Breakdown:** visualize spending habits by category and expense tiers.
+*   **Category Breakdown:** Visualize spending habits by category and expense tiers.
 
 ## Tech Stack
 
